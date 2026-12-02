@@ -109,6 +109,11 @@ header {
   }
 }
 
+#interesses a {
+  text-decoration: none;
+  color: #D87B5C;
+}
+
 #hero h1 {
   font-size: 40px;
   margin-top: 15px;
